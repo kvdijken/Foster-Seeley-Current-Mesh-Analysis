@@ -1,0 +1,8 @@
+marimo                        0.18.4
+matplotlib                    3.8.0
+matplotlib-inline             0.1.6
+numpy                         1.26.3
+numpydoc                      1.5.0
+pysmithchart                  0.4.1
+scipy                         1.11.4
+sympy                         1.12
